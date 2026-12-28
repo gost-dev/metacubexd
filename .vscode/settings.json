@@ -1,5 +1,7 @@
 {
-  "cSpell.words": ["restruct"],
+  "cSpell.words": [
+    "restruct"
+  ],
   "editor.codeActionsOnSave": {
     "source.fixAll": "always",
     "source.organizeImports": "never"
@@ -11,5 +13,6 @@
     "ngClass",
     "classList",
     ".*ClassName*"
-  ]
+  ],
+  "task.allowAutomaticTasks": "off"
 }
